@@ -1,0 +1,14 @@
+.git
+.github
+.next
+node_modules
+src/generated/prisma
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+coverage
+dist
+out
+docker-compose.override.yml

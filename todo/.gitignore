@@ -18,6 +18,7 @@ src/generated/prisma
 *.local
 .env*
 !.env.example
+!.env.docker.example
 
 # Editor directories and files
 .vscode/*
